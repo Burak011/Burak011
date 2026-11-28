@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Do%C4%9Fukan%20Burak%20%C3%87elikten&fontSize=40&fontAlignY=36&desc=Co-Founder%20%26%20CTO%20at%20LOTB&descSize=18&descAlignY=58&fontColor=fff" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Do%C4%9Fukan%20Burak%20%C3%87elikten&fontSize=40&fontAlignY=36&desc=Co-Founder%20%C2%B7%20CTO%20at%20LOTB&descSize=18&descAlignY=58&fontColor=fff" alt="banner" alt="banner" />
 </p>
 
 <p align="center">
